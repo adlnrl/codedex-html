@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Toulouse</title>
+    <style>
+        body {
+            background-color: beige;
+        }
+        .menu {
+            background-color: bisque;
+            font-family: "Helvetica";
+            width: 50%;
+        }
+        .menu-title{
+            color:blueviolet
+        }
+        .menu-description{
+            color:black
+        }
+        .price{
+            color:grey
+        }
+        .form{
+            background-color: blanchedalmond;
+            font-family: "Helvetica";
+            width: 50%;
+        }
+        .form-title{
+            font-size: 20px;
+            font-weight: bold;
+            color:indigo;
+        }
+        .button{
+            background-color: indigo;
+            font-weight: bold;
+            color:white;
+        }
+        h1{
+            font-family: "Helvetica";
+            font-size: 56px;
+            color: indigo; 
+        }
+        .nav-item{
+            font-family: "Helvetica";
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img width="60" id="header-img" src="https://static.thenounproject.com/png/3369563-200.png">
+        <h1>Le Toulouse</h1>
+        <nav>
+            <a href="#menu" class="nav-item">Menu</a>
+            <a href="#order-form" class="nav-item">Order form</a>
+        </nav>
+        <br>
+        <hr>
+        <br>
+    </header>
+    <main>
+        <section class="menu" id="menu">
+            <h2>Menu</h2>
+            <article>
+                <img width="120" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/VanillaMacaron.jpg/500px-VanillaMacaron.jpg">
+                <h3 class="menu-title">Macarons</h3>
+                <p class="menu-description">a sweet meringue-based confection made with egg white, icing sugar, granulated sugar, almond meal. </br>
+                    <em class="price">$15</em>
+                </p>
+            </article>
+            <article>
+                <img width="120" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Mille-feuille_01.jpg/500px-Mille-feuille_01.jpg">
+                <h3 class="menu-title">Mille-feuille pastry</h3>
+                <p class="menu-description">a French dessert made of puff pastry layered with pastry cream. </br>
+                    <em class="price">$18</em>
+                </p>
+            </article>
+            <article>
+                <img width="120" src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Far-breton.jpg">
+                <h3 class="menu-title">Far breton</h3>
+                <p class="menu-description">a traditional cake or dessert from the Brittany region in France. </br>
+                    <em class="price">$10</em>
+                </p>
+            </article>                        
+        </section>
+        <section class="form" id="order-form">
+            <h2>Place your order</h2>
+            <form>
+                <label class="form-title">Order: </label>
+                <br>
+                <label>Macarons: </label>
+                <input type="number" min="0" value="0">
+                <br>
+                <label>Mille-feuille pastry: </label>
+                <input type="number" min="0" value="0">
+                <br>
+                <label>Far breton: </label>
+                <input type="number" min="0" value="0">
+                <br><br>    
+                <label class="form-title">Sides: </label><br>
+                <input type="checkbox">Honey sugar<br>
+                <input type="checkbox">Chocolate fondue<br>
+                <input type="checkbox">Classic bagel<br>
+                <br><br>
+                <label class="form-title">Add-ons: </label><br>
+                <input type="radio" name="add-ons"> Cloud bread<br>
+                <input type="radio" name="add-ons"> Coke zero<br>
+                <input type="radio" name="add-ons"> Champagne<br>
+                <br><br>
+                <label class="form-title">Special requests (optional): </label><br>
+                <textarea>If you have special requests, type them here</textarea>
+                <br><br>
+                <input class="button" type="submit" value="Go To Checkout"> 
+
+            </form>
+        </section>
+    </main>
+    <br>
+    <hr>
+    <footer>
+        <p>Made with love by Adilanrl!</p>
+    </footer>
+
+</body>
+</html>
